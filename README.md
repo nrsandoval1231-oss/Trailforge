@@ -18,3 +18,9 @@ Start: `uv run --python 3.11 trailforge-ui --saved-only` and visit http://127.0.
 
 ## Integrity
 Keep source timestamps, official verification, document versions, permissions and supplier confidentiality. Never invent contacts, values, deadlines, compliance or award outcomes; never convert expired to awarded automatically. Preserve functioning code until migrated and tested.
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) · [MEMORY.md](MEMORY.md)
+
+[PRD.md](docs/PRD.md) · [CANONICAL_VISION.md](docs/CANONICAL_VISION.md) · [PRD_ALIGNMENT.md](docs/PRD_ALIGNMENT.md) · [UI_VISION.md](docs/UI_VISION.md) · [ARCHITECTURE.md](docs/ARCHITECTURE.md)
