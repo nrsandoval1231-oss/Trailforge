@@ -1,5 +1,7 @@
 # Trailforge builder guide
 
+When stuck, uncertain, or recovering from context loss, reread the canonical PRD (or the governing mission or specification if no PRD exists), confirm the intended outcome and acceptance criteria, then continue within the approved scope.
+
 ## What this is
 
 Help procurement teams discover opportunities, pursue active solicitations and learn from historical records.
